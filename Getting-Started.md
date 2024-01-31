@@ -6,6 +6,11 @@ Check out the following resources for the best guide to learn p5 from awesome ed
 
 ## Crash course
 
-| Example Link | Description |
-| --- | --------- |
-| [Setup_and_draw](https://editor.p5js.org/p5/sketches/Structure:_Setup_and_Draw) | Horizontal line that is animated moving upwards |
+P5 has similar mandatory functions as Arduino. `setup()` and `draw()`.
+
+In traditional hand drawn animation, when you want to animate an object, you would simply take an empty canvas, draw your object, then open a new canvas and translate / transform your object then repeat this process until your animation is complete.
+
+Check out these simple examples to see how we can trigger the `draw()` function as a loop or on event.
+- https://editor.p5js.org/p5/sketches/Structure:_Setup_and_Draw
+- https://editor.p5js.org/p5/sketches/Structure:_Redraw
+- https://editor.p5js.org/p5/sketches/Transform:_Rotate
