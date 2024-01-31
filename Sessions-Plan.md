@@ -17,6 +17,8 @@ Number of sessions: 1hr * 11 days
 - 1/2 Pull up a simple example and live code messing around
 - 2/2 Let the students mess around with it themselves
 
+
+
 # Week 2 - ?
 ## Tasks
 ## Learning Goals
