@@ -1,1 +1,2 @@
 - Make an Opus Magnum clone in P5
+- Making a L system workshop, how to figure out starting axioms
