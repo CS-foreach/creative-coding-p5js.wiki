@@ -2,10 +2,14 @@ Number of sessions: 1hr * 11 days
 
 
 # Week 1 - Intro to Processing
+## Tasks
+- Get everyone logged into https://editor.p5js.org/
 
-Learning Goal
+## Learning Goals
 - Get familiar with the environment
 - Get familiar with changing values of functions / variables
+
+
 
 # Week 2 - ?
 
