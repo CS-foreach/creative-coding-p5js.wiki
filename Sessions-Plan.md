@@ -10,7 +10,9 @@ Number of sessions: 1hr * 11 days
 
 ## Learning Goals
 - Get familiar with the environment
-- Get familiar with changing values of functions / variables
+- 1/2 Pull up a simple example and live code messing around
+- 2/2 Let the students mess around with it themselves
+- Have a mind blower
 
 # Week 2 - ?
 ## Tasks
