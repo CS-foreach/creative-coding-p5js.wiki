@@ -1,5 +1,8 @@
 Number of sessions: 1hr * 11 days
 
+# Week 0 - Prep!
+## Tasks
+- How will they share with each other?
 
 # Week 1 - Intro to Processing
 ## Tasks
@@ -9,9 +12,9 @@ Number of sessions: 1hr * 11 days
 - Get familiar with the environment
 - Get familiar with changing values of functions / variables
 
-
-
 # Week 2 - ?
+## Tasks
+## Learning Goals
 
 # Week 3 - ?
 
