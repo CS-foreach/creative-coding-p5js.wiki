@@ -49,25 +49,27 @@ source code, reach out to rlay@ucsd.edu and join the
 
 Contributors:
 - Ryan Lay rlay@ucsd.edu
+- Korey Ray kkray@ucsd.edu
 
 ## Online Resources
 
 | Link | Description |
 | --- | --- |
-| [GitHub/Creative-Monarch](https://github.com/CS-foreach/24-Workshop-Creative-Monarch) | Workshop Repo |
-| [Slides/Workshop_Presentation]() | Presentation for the workshop |
-| [GitHub/Lesson_Plan](./workshop.md) | Lesson Plan / Agenda |
+| [GitHub/Wiki](https://github.com/CS-foreach/Creative-Coding-P5/wiki/Sessions-Plan) | Lesson Plan / Agenda |
 | [Processing/p5](https://editor.p5js.org/) | Online Editor |
 | [YouTube/CodingTrain](https://thecodingtrain.com/tracks/code-programming-with-p5-js) | Professor that also teaches creative coding using processing |
 | [MIT/CodeAsACreativeMedium](https://github.com/CodeAsCreativeMedium/exercises) | Book on how to teach creative coding |
 | [GitHub/Golanlevin](https://github.com/golanlevin/lectures/) | The author of Code as a Creative Medium has publicy availble lectures |
 | [GitHub/NatureOfCode](https://github.com/nature-of-code/noc-book-2023) | The author of coding train has a book on advanced processing and nature coding. |
 
+
+<!-- commented until needed
 ## Physical Resources
 
 | Link | Description | Activity |
 | --- | --- | --- |
 | [Amazon/Item]() | `What is the item` | `what is it for` |
+-->
 
 
 ## Installation Instructions
