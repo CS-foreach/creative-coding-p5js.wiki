@@ -1,9 +1,11 @@
-# Shares
+# Shares & Ideas
 <!-- to add to the table, copy paste the top line (right below this comment) to the bottom, 
 then replace the text with your values -->
 | Description | Creator | `editor.p5js` code |
 |-|-|-|
 | ASCII 6-direction keyboard movement | Korey | [3nA3cA9MP](https://editor.p5js.org/phentos/sketches/3nA3cA9MP) |
+| L systems | !? | !? |
+| Opus Magnum clone | !? | !? |
 
 # Snippets
 ### Maximize board size
@@ -25,7 +27,3 @@ Usage notes:
 - [`resizeCanvas`](https://p5js.org/reference/#/p5/resizeCanvas)
   - clears the board then calls `draw()` 
   - to not call `draw()`, pass the optional third argument `NoRedraw=true` (the canvas is still cleared)
-
-# Ideas
-- Opus Magnum clone
-- L system workshop, how to figure out starting axioms
