@@ -24,7 +24,7 @@ Usage notes:
   - has an optional `Event` parameter
 - [`resizeCanvas`](https://p5js.org/reference/#/p5/resizeCanvas)
   - clears the board then calls `draw()` 
-  ` Pass the optional third argument `NoRedraw=True` to keep board contents
+  - to not call `draw()`, pass the optional third argument `NoRedraw=true` (the canvas is still cleared)
 
 # Ideas
 - Opus Magnum clone
