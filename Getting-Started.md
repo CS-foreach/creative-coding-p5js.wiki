@@ -19,7 +19,8 @@ Check out these simple examples to see how we can trigger the `draw()` function 
 
 ### Presenting
 
-To full screen the editor, change `/sketches/` in the URL to `/full/`. For example, `https://editor.p5js.org/p5/sketches/Interaction:_Wavemaker` -> `https://editor.p5js.org/p5/full/Interaction:_Wavemaker`.
+To full screen the editor, change `/sketches/` in the URL to `/full/`. 
+For example, (https://editor.p5js.org/p5/sketches/Interaction:_Wavemaker)[https://editor.p5js.org/p5/sketches/Interaction:_Wavemaker] becomes [https://editor.p5js.org/p5/full/Interaction:_Wavemaker](https://editor.p5js.org/p5/full/Interaction:_Wavemaker).
 
 To share a full screen link, follow these steps:
 1. Click `File` at the top left
