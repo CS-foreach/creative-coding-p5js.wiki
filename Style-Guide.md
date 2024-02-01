@@ -3,6 +3,6 @@
   - Similarly, if adding a function to help with some task, its name should resemble `theThingItDoes()`.
 - Use `let` instead of `var`.
 - Use color strings instead of RGB whenever possible. 
-  - For example: `fill('green')`.
+  - For example: `fill('green')` instead of `fill(0, 255, 0)`.
 
 <!-- arrow functions allowed?  -->
