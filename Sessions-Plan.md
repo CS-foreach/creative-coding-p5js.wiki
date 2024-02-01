@@ -1,5 +1,9 @@
-Number of sessions: 1hr * 11 days
+# Workshop Flow Proposal
 
+- first half exploring and learning how to use a new feature through an example. 
+- second half can be personal time to work on a project.
+
+Sessions: 11 days, one hour each
 # Week 0 - Prep!
 ## Tasks
 - How will they share with each other?
