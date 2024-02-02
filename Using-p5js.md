@@ -27,3 +27,12 @@ Usage notes:
 - [`resizeCanvas`](https://p5js.org/reference/#/p5/resizeCanvas)
   - clears the board then calls `draw()` 
   - to not call `draw()`, pass the optional third argument `NoRedraw=true` (the canvas is still cleared)
+
+### Output a `.gif`
+![particles](https://github.com/CS-foreach/Creative-Coding-P5/assets/40075433/6072c064-6ad3-4e20-83f4-32b70103e34f)
+
+Use `saveGif('yourFileName', durationInSeconds)`. To autorecord, put it in `setup()`. For a keypress, add it to `keyPressed()`.
+
+Usage notes:
+- It uses the sketch's framerate, not actual time. With the default fps of 60 a "5 second" gif would be however long it takes to capture 300 (60 * 5) frames. See: [`frameRate()`](https://p5js.org/reference/#/p5/frameRate)
+- The above gif is from [Simulate Particle](https://editor.p5js.org/p5/sketches/Simulate:_Particle)
