@@ -18,8 +18,8 @@ Sessions: 11 days, one hour each
 - Have a mind blower
 
 ## Agenda
-- 1/2 Pull up a simple example and live code messing around
-- 2/2 Let the students mess around with it themselves
+1. Pull up a simple example and live code messing around
+2. Let the students mess around with it themselves
 
 
 
