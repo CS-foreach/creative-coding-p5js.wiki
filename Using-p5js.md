@@ -6,6 +6,9 @@ then replace the text with your values -->
 | ASCII 6-direction keyboard movement | Korey | [3nA3cA9MP](https://editor.p5js.org/phentos/sketches/3nA3cA9MP) |
 | L systems | !? | !? |
 | Opus Magnum clone | !? | !? |
+| LED Light Grid |  Dr. Em | [light grid](https://editor.p5js.org/emily0/sketches/RDIQn-_li)
+
+![LED light grid](https://media.discordapp.net/attachments/962553626432241674/1204620503059275858/ggggg.gif?ex=65d56544&is=65c2f044&hm=329b3d859d90345ec83794d7cabc674c27b66d53eaf8301ab468bfb491a642a3&=)
 
 # Snippets
 ### Maximize board size
