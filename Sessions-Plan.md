@@ -23,6 +23,9 @@ Sessions: 11 days, one hour each
 
 # Week 2 - ?
 ## Tasks
+- Get familiar with the environment
+- 
+
 ## Learning Goals
 
 # Week 3 - ?
