@@ -21,8 +21,6 @@ Sessions: 11 days, one hour each
 1. Pull up a simple example and live code messing around
 2. Let the students mess around with it themselves
 
-
-
 # Week 2 - ?
 ## Tasks
 ## Learning Goals
