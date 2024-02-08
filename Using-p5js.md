@@ -48,4 +48,5 @@ If it works now, then try uploading the image into assets and trying again.
 After you complete the first two steps, all images should load in properly now.
 
 (I tested this 3 times and it only works after you create a new folder, then upload it in the new folder, then try reuploading it normally)
+
 [My sketch](https://editor.p5js.org/nlchung/sketches/9FnKrSq6M)
